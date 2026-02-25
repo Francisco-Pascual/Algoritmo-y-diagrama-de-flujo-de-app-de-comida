@@ -1,0 +1,47 @@
+ALGORITMO: Pedido de comida en aplicación 
+
+1. Inicio.
+
+2. Mostrar pantalla de bienvenida.
+
+3. Solicitar al usuario iniciar sesión o registrarse.
+
+4. Si el usuario tiene cuenta, iniciar sesión; de lo contrario, permitir registro.
+
+5. Solicitar dirección de entrega.
+
+6. Verificar si la dirección está dentro del área de servicio.
+
+7. Si no está dentro del área, mostrar mensaje de error: “Fuera del área de entrega” y volver a solicitar dirección de entrega.
+
+8.Si está dentro del área, continuar.
+
+9. Mostrar tienda más cercana y su número de contacto.
+
+10. Mostrar menú de platillos con precios e imágenes.
+
+11. Permitir seleccionar un platillo.
+
+12. Agregar platillo al carrito de compras.
+
+13. Preguntar: ¿Agregar otro platillo?
+
+14. Si la respuesta es sí, regresar a mostrar menú de platillos con precios e imágenes.
+
+15. Si la respuesta es no, continuar.
+
+16. Mostrar resumen del pedido (platillos, cantidad, precio total).
+
+17. Preguntar: ¿Modificar o eliminar algún platillo?
+
+18. Si la respuesta es sí, regresar a mostrar menú de platillos con precios e imágenes.
+
+19. Si la respuesta es no, continuar.
+
+20. Solicitar método de pago (tarjeta, efectivo, billetera electrónica).
+
+21. Ofrecer opción de seguir el pedido en tiempo real.
+
+22. Mostrar mensaje: “¡Gracias por su compra!”.
+
+23. Fin.
